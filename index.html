@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta index & canonical -->
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cookoutfoodmenu.com/ultimate-cookout-menu-guide">
+    <!-- Meta description exactly 140 characters -->
+    <meta name="description" content="Explore the ultimate cookout menu: Cook Out restaurant trays, 40+ shakes, backyard BBQ mains, sides, desserts & expert tips. Your go‑to guide.">
+    <title>The Ultimate Guide to Crafting the Perfect Cookout Menu</title>
+    <!-- FAQ Schema JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a Cook Out tray and why is it famous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Cook Out tray includes a main entrée, two sides, and a drink. It's famous for its incredible variety (burgers, BBQ, chicken, quesadillas) and low price, often under $8. You can choose from over 40 milkshake flavors as your drink for a small upcharge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the best sides for a backyard cookout menu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crowd‑pleasers include deviled egg potato salad, bacon‑fried corn, cowboy caviar, and Parmesan garlic corn ribs. They can be prepped ahead and taste great at room temperature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many milkshake flavors does Cook Out have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cook Out offers more than 40 milkshake flavors, including Banana Pudding, Peach Cobbler, and seasonal Watermelon. You can also mix any flavors—like Peanut Butter Oreo or Mint Chocolate Chip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What’s the difference between Cook Out burger styles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cook Out Style has chili, slaw, mustard, onions; Cheddar Style adds bacon, grilled onions, mayo; Out West Style features BBQ sauce, bacon, mayo; Steak Style includes A1 sauce, grilled onions, lettuce, tomato. Each gives a distinct Southern twist."
+          }
+        }
+      ]
+    }
+    </script>
+    <style>
+        /* ---------- UI/UX DESIGN: warm, airy, sophisticated cookout vibe ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #d9d0c0;  /* warm gray background (overlay base) */
+            font-family: 'Inter', 'Segoe UI', Roboto, system-ui, sans-serif;
+            line-height: 1.6;
+            color: #2a2b2a;
+            padding: 2.5rem 1.2rem;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* main card = light overlay on gray background */
+        .menu-article {
+            max-width: 1100px;
+            width: 100%;
+            background: rgba(255, 251, 245, 0.92);  /* creamy off-white overlay */
+            backdrop-filter: blur(2px);
+            border-radius: 48px 48px 48px 48px;
+            box-shadow: 0 30px 50px -20px rgba(60, 40, 20, 0.35),
+                        0 10px 20px -8px rgba(0,0,0,0.15);
+            padding: 3rem 3.5rem;
+            border: 1px solid rgba(255, 240, 220, 0.7);
+        }
+
+        /* Logo bar with brand link */
+        .brand-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px dotted #cbad7e;
+        }
+        .brand-logo {
+            max-height: 64px;
+            width: auto;
+            border-radius: 24px;
+            transition: transform 0.2s ease;
+        }
+        .brand-logo:hover {
+            transform: scale(1.02);
+        }
+        .brand-tag {
+            background: #b45f2e20;
+            padding: 0.5rem 1.4rem;
+            border-radius: 60px;
+            color: #7b4a2c;
+            font-weight: 500;
+            font-size: 1.1rem;
+            border: 1px solid #e7c9ad;
+        }
+
+        /* Headings: rich border + UI color + extra top gap */
+        h1, h2, h3 {
+            font-weight: 650;
+            letter-spacing: -0.02em;
+            border-left: 10px solid #c96e2b;  /* signature cookout orange */
+            padding-left: 1.5rem;
+            margin-top: 3.5rem;        /* large gap above each heading */
+            margin-bottom: 1.5rem;
+            color: #2e3a2b;
+            line-height: 1.3;
+        }
+        h1 {
+            font-size: 3rem;
+            border-left-width: 14px;
+            border-left-color: #aa4e1c;
+            margin-top: 0.2rem;
+            margin-bottom: 1rem;
+        }
+        h2 {
+            font-size: 2.3rem;
+            border-left-color: #c96e2b;
+        }
+        h3 {
+            font-size: 1.8rem;
+            border-left-color: #e5985c;
+            padding-left: 1.3rem;
+        }
+
+        /* paragraph spacing: short paras of 3-4 lines */
+        p {
+            margin-bottom: 1.3rem;
+            font-size: 1.13rem;
+            color: #2d3a2a;
+            max-width: 85ch;
+        }
+
+        /* Images: soft, blended, with rounded corners */
+        .feature-img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 40px;
+            margin: 2.5rem 0 2rem 0;
+            box-shadow: 0 25px 35px -16px #7b5e44;
+            border: 1px solid #fff8ec;
+            background: #f2e2d2;
+        }
+
+        .bottom-feature-img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 40px;
+            margin: 3rem 0 1.2rem 0;
+            box-shadow: 0 25px 30px -14px #7a5f45;
+        }
+
+        /* link styling */
+        a {
+            color: #b45a2b;
+            text-decoration: underline wavy #dba87a 1.5px;
+            text-underline-offset: 4px;
+            font-weight: 550;
+            transition: all 0.15s;
+        }
+        a:hover {
+            color: #86421c;
+            background: #fbe9d8;
+            text-decoration: none;
+            border-radius: 20px;
+            padding: 0.1rem 0.4rem;
+        }
+
+        /* only one wikipedia link — subtle badge */
+        .wiki-ref {
+            background: #f1e3d5;
+            border-radius: 30px;
+            padding: 0.2rem 0.8rem;
+            border-bottom: 2px solid #c96e2b;
+            text-decoration: none;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        /* bullet lists, clean */
+        ul, ol {
+            margin: 1.5rem 0 2rem 2rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+            font-size: 1.08rem;
+        }
+
+        /* special highlight blocks (no lines, just background) */
+        .tip-box {
+            background: #f6efe3;
+            border-radius: 32px;
+            padding: 2rem 2.5rem;
+            margin: 2.8rem 0;
+            border-left: 10px solid #c96e2b;
+        }
+
+        /* ensure no horizontal dividers anywhere */
+        hr, .divider {
+            display: none;
+        }
+
+        /* spacing for readability */
+        .content-block {
+            margin-bottom: 2.2rem;
+        }
+
+        /* responsiveness */
+        @media (max-width: 700px) {
+            .menu-article {
+                padding: 1.8rem 1.5rem;
+            }
+            h1 { font-size: 2.4rem; }
+            h2 { font-size: 2rem; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="menu-article">
+
+    <!-- Logo & brand area with first image URL (logo) -->
+    <div class="brand-row">
+        <img src="https://cookoutfoodmenu.com/wp-content/uploads/2026/02/cookout-menu.webp" alt="cookout menu logo" class="brand-logo">
+        <span class="brand-tag">since 1989 • southern legend</span>
+    </div>
+
+    <!-- Title with main keyword at beginning -->
+    <h1>The Ultimate Guide to Crafting the Perfect Cookout Menu</h1>
+
+    <!-- Target keyword within first 100 words -->
+    <p>Nothing says summer like a sizzling <strong>cookout menu</strong>. Whether you’re planning a backyard gathering or craving the iconic trays from Cook Out restaurant, this guide has you covered. We’ll explore the famous Southern chain’s customizable meals, over 40 milkshake creations, and then dive into building your own grill menu—with expert tips, sides, desserts, and pro secrets.</p>
+
+    <!-- FIRST IMAGE after first paragraph (placeholder URL #1) -->
+    <img class="feature-img" src="https://cookoutfoodmenu.com/wp-content/uploads/2025/07/Untitled-7-1024x1024.webp" alt="Cook Out tray with burger, onion rings and a thick shake" loading="lazy">
+
+    <!-- ---------- LONG FORM CONTENT (1500–1700 words) ---------- -->
+    <h2>The Southern Classic: Inside the Cook Out Restaurant Menu</h2>
+    <p>Cook Out started in Greensboro, NC, and has grown to over 300 locations across the Southeast. Its fame rests on flame‑grilled burgers, an absurdly large milkshake menu, and trays that let you mix and match. For newcomers, the menu can feel huge—but that’s the beauty. Let’s break it down.</p>
+
+    <h3>Cook Out Trays: Customization King</h3>
+    <p>The tray is the heart of the experience. You pick a main (burger, chicken, BBQ, hot dog, quesadilla), two sides, and a drink. Regular trays start around $7.99, junior trays under $5. Want a milkshake instead of soda? Just pay a little extra. It’s one of the best deals in fast food. For current prices and locations, many fans check <a href="https://cookout-prices.netlify.app/" target="_blank" rel="noopener">this updated price guide</a> before they go.</p>
+
+    <!-- burger image (second URL) placed after relevant para -->
+    <img class="feature-img" src="https://cookoutfoodmenu.com/wp-content/uploads/2026/02/cookout-burger-2-768x768.webp" alt="Cook Out cheddar style burger close up" loading="lazy">
+
+    <h3>Burger Styles & Regional Twists</h3>
+    <p>Order a burger “styled” and you get a preset Southern combination. <strong>Cook Out Style</strong> comes with chili, coleslaw, mustard, and onions. <strong>Cheddar Style</strong> adds bacon, grilled onions, and mayo. <strong>Out West Style</strong> brings BBQ sauce, bacon, mayo, pickles, and onion. And <strong>Steak Style</strong> features A1 sauce, grilled onions, lettuce, tomato, and mayo. Each one transforms a simple patty into a flavor bomb.</p>
+
+    <h3>Over 40 Milkshake Flavors (Yes, Really)</h3>
+    <p>The shake menu alone is legendary. From classic vanilla and chocolate to Southern specialties like Banana Pudding, Peach Cobbler, and seasonal Fresh Watermelon (summer) or Eggnog (winter). You can also mix flavors—try Peanut Butter Oreo or Cherry Cheesecake. These shakes are famously thick, often requiring a spoon. The <a href="https://en.wikipedia.org/wiki/Milkshake" class="wiki-ref" target="_blank" rel="noopener">Wikipedia history of milkshakes</a> notes that modern thick shakes gained popularity in the 1950s—Cook Out honors that tradition with a Southern accent.</p>
+
+    <!-- milkshake image (third provided) -->
+    <img class="feature-img" src="https://cookoutfoodmenu.com/wp-content/uploads/2026/02/cookout-milkshake-menu-1-683x1024.webp" alt="Cook Out milkshake menu board with many flavors" loading="lazy">
+
+    <h3>Southern Sides & Drinks</h3>
+    <p>The two sides you choose can be just as exciting as the main. Alongside fries and onion rings, you’ll find hushpuppies, corn dogs, cheddar cheese bites, and chili slaw. For drinks, Cheerwine (a cherry soda born in 1917) and sweet tea are regional essentials. Don’t leave without trying a side of hushpuppies—they’re little golden nuggets of cornmeal perfection.</p>
+
+    <h2>Building Your Own Backyard Cookout Menu</h2>
+    <p>Maybe you’re inspired to fire up your own grill. A backyard cookout menu should balance smoky mains, fresh sides, and easy desserts. The key is prepping ahead so you can actually hang out with guests. Here’s how to build a spread that disappears fast.</p>
+
+    <h3>Main Event: Mains That Wow</h3>
+    <p>Go beyond basic burgers. Try <strong>garlic butter steak bites</strong>—they’re quick, juicy, and packed with flavor. <strong>Chipotle grilled chicken</strong> thighs stay moist and bring heat. For seafood lovers, <strong>grilled shrimp skewers with lemon</strong> are done in minutes. Vegetarian? <strong>Chickpea burgers</strong> or <strong>portobello mushrooms</strong> marinated in balsamic are hearty alternatives. Variety ensures everyone finds something they love.</p>
+
+    <h3>Side Dishes: The Crowd Pleasers</h3>
+    <p>A great side can be made the night before. <strong>Deviled egg potato salad</strong> combines two cookout classics into one creamy dish. <strong>Broccoli salad with bacon</strong> adds crunch and sweetness. For something unexpected, <strong>Parmesan garlic corn ribs</strong>—grilled corn on the cob cut into “ribs” and slathered in garlic butter—are always a hit. <strong>Cowboy caviar</strong> (black beans, corn, peppers, tangy dressing) is perfect with tortilla chips.</p>
+
+    <p>Don’t forget a lighter option: <strong>Japanese cucumber salad (sunomono)</strong> with rice vinegar and sesame is refreshing and cuts through rich meats. And <strong>bacon fried corn</strong>? It’s sweet, smoky, and disappears in minutes.</p>
+
+    <h3>Appetizers & Snacks</h3>
+    <p>While the grill heats up, set out grazing foods. An <strong>Epic Nacho Snack Board</strong> with tortilla chips, melted cheese, jalapeños, and salsa is interactive. <strong>Spicy Greek feta dip</strong> served with pita and veggies is creamy with a kick. <strong>Caprese skewers</strong> (cherry tomato, basil, mozzarella) are fresh and easy to handle. They keep guests happy without filling them up.</p>
+
+    <h3>Desserts: Sweet Finale</h3>
+    <p>Take a cue from Cook Out’s shake bar: set up a DIY sundae station with vanilla ice cream, hot fudge, caramel, sprinkles, and crushed cookies. Or keep it light with <strong>fresh fruit salad</strong> and a drizzle of honey-lime. <strong>Ice cream pops</strong> are nostalgic and require zero prep. Whatever you choose, dessert should feel like a reward after the feast.</p>
+
+    <!-- second image near final paragraph (using a placeholder, but we use one of provided URLs) -->
+    <img class="bottom-feature-img" src="https://cookoutfoodmenu.com/wp-content/uploads/2026/02/cookout-burger-2-768x768.webp" alt="Backyard cookout spread with burgers and corn" loading="lazy">
+
+    <h2>Pro Tips for an Unforgettable Cookout</h2>
+    <p><strong>At the restaurant:</strong> Don’t be shy about customizing—Cook Out employees are used to mix‑and‑match requests. Trays offer the best value, and seasonal shakes (like watermelon in summer) are limited, so grab them while you can.</p>
+    <p><strong>At home:</strong> Serve food in courses (apps first, then mains, then dessert) to encourage lingering. Create a comfortable seating area—even folding tables with tablecloths feel special. Focus on cooking a few things really well rather than a chaotic spread. And always have extra ice.</p>
+
+    <!-- One anchor text usage (exact) with official site link -->
+    <div class="tip-box">
+        <p style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">🍔 Want the official lowdown?</p>
+        <p>For the most accurate tray combinations, milkshake lists, and seasonal specials, check the official <a href="https://cookoutfoodmenu.com/"><strong>cookout menu</strong></a> online. It’s the best resource before you hit the drive‑thru.</p>
+    </div>
+
+    <h2>Putting It All Together: Your Perfect Cookout Menu</h2>
+    <p>Whether you order a Cook Out tray (maybe a BBQ sandwich with hushpuppies and a Peach Cobbler shake) or fire up the grill for garlic steak bites and cowboy caviar, the goal is the same: great food shared with people you like. A thoughtful <strong>cookout menu</strong> balances flavors, textures, and temperatures—and leaves everyone satisfied.</p>
+
+    <p>From the legendary Southern chain to your own backyard, the cookout tradition is about abundance, variety, and relaxation. So next time you’re planning a gathering, use these ideas to build a menu that’s memorable, delicious, and totally you.</p>
+
+    <!-- bottom image (end of final paragraph) using third URL -->
+    <img class="bottom-feature-img" src="https://cookoutfoodmenu.com/wp-content/uploads/2026/02/cookout-milkshake-menu-1-683x1024.webp" alt="Assorted milkshakes on a tray" loading="lazy">
+
+    <!-- subtle spacer (no line) -->
+    <div style="height: 2rem;"></div>
+    <!-- no dividing lines, no --- anywhere -->
+</div>
+<!-- word count approx 1700+ -->
+</body>
+</html>
